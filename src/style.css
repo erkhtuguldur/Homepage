@@ -1,0 +1,210 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/*
+  Josh's Custom CSS Reset
+  https://www.joshwcomeau.com/css/custom-css-reset/
+*/
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+#root, #__next {
+  isolation: isolate;
+}
+
+header{
+    background-color: wheat;
+    display: flex;
+    width: 100vw;
+    padding: 2%;
+    justify-content: center;
+    align-items: center;
+    min-width: 100vw;
+}
+
+footer{
+    background-color: wheat;
+}
+
+#mainPic{
+    /* width: 24vw; */
+    border-radius: 12px;
+    height: auto;
+    position: relative;
+    /* z-index: 3; */
+}
+.headerLink{
+    width: 40px;
+    height: 40px;
+}
+
+#bioContainer{
+    border: red 1px solid;
+    border-radius: 10px;
+}
+.bio{
+    max-width: 80%;
+    margin-bottom: 0.8rem;
+    overflow-wrap: break-word;
+}
+#bioHeader{
+    min-width: 80%;
+    text-align: left;
+    margin-bottom: 1rem;
+}
+#name{
+    position: absolute;
+    z-index: 4;
+    top: 16rem;
+    left: 2rem;
+    font-size: 4rem;
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+    white-space: nowrap;
+}
+
+
+*{
+    border: 1px red solid;
+}
+.imgCont{
+    position: relative;
+    flex-shrink: 0;
+    width: 25rem;
+    z-index: 3;
+}
+.backColor{
+    background-color: #4A70A9;
+    clip-path: polygon(0 0, 100% 0, 100% 20%, 0 70%);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70%;
+    z-index: 1;
+}
+
+
+
+
+@media (min-width: 751px) and (max-width: 1000px) {
+    #linksContainer{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+    #mainPic{
+        width: 380px;
+    }
+    #bioContainer{
+        background-color: white;
+        max-width: 60%;
+        max-height: 90%;
+        position: relative;
+        padding: 1%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-end;
+        font-size: 1.2rem;
+        z-index: 2;
+        right: 3rem;
+    }
+    .imgCont{
+        left: 2rem;
+    }
+}
+
+@media (min-width: 1001px) {
+    #linksContainer{
+    display: flex;
+    margin-right: 2%;
+    margin-left: auto;
+    gap: 20px;
+}   
+    #mainPic{
+        width: 380px;
+    }
+    #bioContainer{
+        background-color: white;
+        max-width: 50%;
+        max-height: 90%;
+        position: relative;
+        padding: 3%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-size: 1.2rem;
+        z-index: 2;
+        right: 4rem;
+    }
+}
+
+@media (max-width: 750px) {
+    #linksContainer{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+    #mainPic{
+        width: 380px;
+    }
+    #bioContainer{
+        max-width: 90%;
+        max-height: 90%;
+        width: 380px;
+        position: relative;
+        padding: 1%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        font-size: 1.2rem;
+        z-index: 2;
+    }
+    .imgCont{
+        display: flex;
+        justify-content: center;
+    }
+     header{
+        flex-direction: column;
+     }
+}

@@ -1,5 +1,5 @@
 {
-  "name": "webpacktemplate",
+  "name": "Homepage",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
@@ -8,15 +8,15 @@
 },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/erkhtuguldur/webpackTemplate.git"
+    "url": "git+https://github.com/erkhtuguldur/Homepage.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/erkhtuguldur/webpackTemplate/issues"
+    "url": "https://github.com/erkhtuguldur/Homepage/issues"
   },
-  "homepage": "https://github.com/erkhtuguldur/webpackTemplate#readme",
+  "homepage": "https://github.com/erkhtuguldur/Homepage#readme",
   "description": "",
   "devDependencies": {
     "css-loader": "^7.1.2",
