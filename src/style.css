@@ -57,6 +57,8 @@ header{
     justify-content: center;
     align-items: center;
     min-width: 100vw;
+    position: relative;
+    overflow: hidden;
 }
 
 footer{
@@ -102,7 +104,7 @@ footer{
 
 
 *{
-    border: 1px red solid;
+    /* border: 1px red solid; */
 }
 .imgCont{
     position: relative;
@@ -120,8 +122,50 @@ footer{
     height: 70%;
     z-index: 1;
 }
-
-
+main{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  background-color: wheat;
+  z-index: 3;
+  
+}
+main >h3{
+  z-index: 3;
+  font-size: larger;
+}
+.cardsContainer{
+  display: grid;
+  column-gap: 1.2rem;
+  row-gap: 1.2rem;
+  padding: 1.2rem;
+}
+.projectCard > img{
+  width: auto;
+  height: auto;
+}
+.projectCard{
+  background-color: white;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+.cardText{
+  padding: 1rem;
+}
+.cardText h5{
+  font-size: large;
+  display: flex;
+  align-items: center;
+}
+.headerAndLinks{
+  display: flex;
+  justify-content: space-between;
+}
+.projLink{
+  width: 30px;
+  height: 30px;
+}
 
 
 @media (min-width: 751px) and (max-width: 1000px) {
@@ -150,6 +194,9 @@ footer{
     .imgCont{
         left: 2rem;
     }
+    .cardsContainer{
+        grid-template: 1fr 1fr 1fr / 1fr 1fr;
+    }
 }
 
 @media (min-width: 1001px) {
@@ -175,6 +222,9 @@ footer{
         font-size: 1.2rem;
         z-index: 2;
         right: 4rem;
+    }
+    .cardsContainer{
+        grid-template: 1fr 1fr / 1fr 1fr 1fr;
     }
 }
 
@@ -207,4 +257,7 @@ footer{
      header{
         flex-direction: column;
      }
+     .cardsContainer{
+        grid-template: 1fr 1fr 1fr 1fr 1fr 1fr/ 1fr;
+    }
 }
